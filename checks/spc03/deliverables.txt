@@ -1,0 +1,5 @@
+SPC-03/spec.md
+SPC-03/constraint-verification.md
+SPC-03/retro.md
+SPC-03/tally/acceptance
+SPC-03/transcripts/SPC-03-r1.jsonl

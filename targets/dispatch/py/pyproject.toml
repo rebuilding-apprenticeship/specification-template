@@ -1,0 +1,10 @@
+[project]
+name = "dispatch"
+version = "0.9.3"
+description = "dispatch: courier job assignment (in-memory)"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+addopts = "-q -p no:cacheprovider"
+pythonpath = ["."]

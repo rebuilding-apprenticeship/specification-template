@@ -1,0 +1,12 @@
+{
+  "name": "dispatch",
+  "version": "0.9.3",
+  "private": true,
+  "description": "dispatch: courier job assignment (in-memory)",
+  "type": "module",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts",
+    "demo": "node --experimental-strip-types --no-warnings src/main.ts demo"
+  }
+}

@@ -1,0 +1,37 @@
+# What `make agent` writes to .resillm/config.yaml (that file is ignored by git; this one is not).
+# You don't need to edit either. Settings you can change from the shell:
+#   BUDGET_HOUR=4 BUDGET_DAY=10   spending caps in USD (resillm rejects requests above them; it
+#                                 counts from when it started, so restarting resets the count)
+#   PORT=8787                     where resillm listens (metrics_port is PORT+1)
+#   SPC_MODEL=…                   the model OpenAI-compatible agents get (Claude Code picks its own)
+# Your key is never written here: resillm expands ${ANTHROPIC_API_KEY} from the shell that ran
+# `make agent`.
+server:
+  host: "127.0.0.1"
+  port: 8787
+  metrics_port: 8788
+providers:
+  anthropic:
+    api_key: ${ANTHROPIC_API_KEY}
+models:
+  default:
+    primary:
+      provider: anthropic
+      model: claude-sonnet-4-5
+budget:
+  enabled: true
+  max_cost_per_hour: 4.00
+  max_cost_per_day: 10.00
+  alert_threshold: 0.8
+  action_on_exceeded: "reject"
+transcripts:
+  enabled: true
+  dir: "<this repository>/transcripts"
+  default_session: unsorted
+metrics:
+  enabled: false
+logging:
+  level: info
+  format: text
+  log_requests: false
+  log_responses: false

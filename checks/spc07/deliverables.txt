@@ -1,0 +1,4 @@
+SPC-07/design-note.md
+SPC-07/spec.md
+SPC-07/prototypes/p1/README.md
+SPC-07/transcripts/SPC-07-r1.jsonl

@@ -1,0 +1,7 @@
+SPC-12/gate.toml
+SPC-12/design-note.md
+SPC-12/spec.md
+SPC-12/verification-report.md
+SPC-12/retro.md
+SPC-12/observation.md
+SPC-12/transcripts/SPC-12-r1.jsonl

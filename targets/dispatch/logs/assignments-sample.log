@@ -1,0 +1,60 @@
+2026-03-01T09:01:00Z run pending=1
+2026-03-01T09:01:00Z assign job=J0950 driver=D009 score=0.3 dist=0.3 active=0
+2026-03-01T09:30:00Z cancel job=J0950 driver=D009
+2026-03-01T09:31:00Z run pending=1
+2026-03-01T09:31:00Z assign job=J0950 driver=D012 score=1.5 dist=1.5 active=0
+2026-03-01T10:05:00Z done job=J0950 driver=D012
+2026-03-01T12:01:00Z run pending=1
+2026-03-01T12:01:00Z assign job=J0951 driver=D005 score=0.4 dist=0.4 active=0
+2026-03-01T12:40:00Z cancel job=J0951 driver=D005
+2026-03-01T12:41:00Z run pending=1
+2026-03-01T12:41:00Z assign job=J0951 driver=D005 score=5.4 dist=0.4 active=0
+2026-03-01T13:20:00Z done job=J0951 driver=D005
+2026-03-02T06:26:00Z run pending=1
+2026-03-02T06:26:00Z manual job=J1001 reason=no_eligible_driver
+2026-03-02T08:00:00Z run pending=3
+2026-03-02T08:00:00Z tie job=J1002 score=0.8 drivers=D002,D007
+2026-03-02T08:00:00Z assign job=J1002 driver=D002 score=0.8 dist=0.8 active=0
+2026-03-02T08:00:00Z manual job=J1003 reason=no_driver_in_radius
+2026-03-02T08:00:00Z assign job=J1004 driver=D004 score=0.4 dist=0.4 active=0
+2026-03-02T08:12:00Z run pending=1
+2026-03-02T08:12:00Z assign job=J1005 driver=D011 score=0.3 dist=0.3 active=0
+2026-03-02T08:41:00Z run pending=1
+2026-03-02T08:41:00Z tie job=J1006 score=3.6 drivers=D004,D011
+2026-03-02T08:41:00Z assign job=J1006 driver=D004 score=3.6 dist=1.1 active=1
+2026-03-02T09:00:00Z run pending=2
+2026-03-02T09:00:00Z assign job=J1007 driver=D009 score=0.4 dist=0.4 active=0
+2026-03-02T09:00:00Z tie job=J1008 score=5.6 drivers=D001,D012
+2026-03-02T09:00:00Z assign job=J1008 driver=D001 score=5.6 dist=5.6 active=0
+2026-03-02T09:20:00Z done job=J1002 driver=D002
+2026-03-02T09:30:00Z run pending=3
+2026-03-02T09:30:00Z widen job=J1009 radius=30
+2026-03-02T09:30:00Z assign job=J1009 driver=D017 score=16.7 dist=16.7 active=0
+2026-03-02T09:30:00Z manual job=J1010 reason=no_driver_in_radius
+2026-03-02T09:30:00Z assign job=J1011 driver=D014 score=0.3 dist=0.3 active=0
+2026-03-02T09:40:00Z done job=J1004 driver=D004
+2026-03-02T09:44:00Z done job=J1005 driver=D011
+2026-03-02T10:00:00Z run pending=3
+2026-03-02T10:00:00Z assign job=J1012 driver=D011 score=6.1 dist=6.1 active=0
+2026-03-02T10:00:00Z assign job=J1013 driver=D005 score=15.8 dist=10.8 active=0
+2026-03-02T10:00:00Z assign job=J1014 driver=D007 score=0.1 dist=0.1 active=0
+2026-03-02T10:15:00Z done job=J1006 driver=D004
+2026-03-02T10:18:00Z done job=J1007 driver=D009
+2026-03-02T10:20:00Z cancel job=J1014 driver=D007
+2026-03-02T10:30:00Z run pending=3
+2026-03-02T10:30:00Z assign job=J1014 driver=D004 score=0.6 dist=0.6 active=0
+2026-03-02T10:30:00Z assign job=J1015 driver=D017 score=7.7 dist=5.2 active=1
+2026-03-02T10:30:00Z assign job=J1016 driver=D002 score=0.1 dist=0.1 active=0
+2026-03-02T10:55:00Z done job=J1008 driver=D001
+2026-03-02T11:05:00Z done job=J1009 driver=D017
+2026-03-02T11:15:00Z run pending=3
+2026-03-02T11:15:00Z assign job=J1017 driver=D017 score=2.9 dist=0.4 active=1
+2026-03-02T11:15:00Z assign job=J1018 driver=D011 score=4.4 dist=1.9 active=1
+2026-03-02T11:15:00Z tie job=J1019 score=0.3 drivers=D009,D012
+2026-03-02T11:15:00Z assign job=J1019 driver=D012 score=0.3 dist=0.3 active=0
+2026-03-02T11:30:00Z done job=J1014 driver=D004
+2026-03-02T11:40:00Z done job=J1016 driver=D002
+2026-03-02T12:00:00Z run pending=2
+2026-03-02T12:00:00Z assign job=J1020 driver=D002 score=8.1 dist=8.1 active=0
+2026-03-02T12:00:00Z tie job=J1021 score=3.0 drivers=D004,D009
+2026-03-02T12:00:00Z assign job=J1021 driver=D009 score=3.0 dist=3.0 active=0

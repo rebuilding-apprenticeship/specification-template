@@ -1,0 +1,14 @@
+{
+  "name": "tally",
+  "version": "1.0.0",
+  "description": "tally (specification edition): a small in-memory wallet and ledger service",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts",
+    "start": "node --experimental-strip-types --no-warnings src/main.ts serve"
+  }
+}

@@ -1,0 +1,3 @@
+SPC-11/dashboard.md
+SPC-11/analysis.md
+SPC-11/checklist.md

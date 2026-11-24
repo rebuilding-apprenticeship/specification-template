@@ -1,0 +1,4 @@
+SPC-04/spec.md
+SPC-04/retro.md
+SPC-04/tally/acceptance
+SPC-04/transcripts/SPC-04-r1.jsonl

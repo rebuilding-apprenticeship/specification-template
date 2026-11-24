@@ -1,0 +1,8 @@
+SPC-08/questions.md
+SPC-08/stakeholder-chat.md
+SPC-08/spec-v1.md
+SPC-08/spec-v2.md
+SPC-08/retro.md
+SPC-08/tally/acceptance
+SPC-08/transcripts/SPC-08-r1.jsonl
+SPC-08/transcripts/SPC-08-r2.jsonl

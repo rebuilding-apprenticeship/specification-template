@@ -1,0 +1,8 @@
+SPC-01/run1-retro.md
+SPC-01/ticket1-spec.md
+SPC-01/ticket2-spec.md
+SPC-01/ticket3-spec.md
+SPC-01/reflection.md
+SPC-01/tally/acceptance
+SPC-01/transcripts/SPC-01-r1.jsonl
+SPC-01/transcripts/SPC-01-r2.jsonl

@@ -1,0 +1,7 @@
+SPC-06/behaviour-note.md
+SPC-06/spec.md
+SPC-06/retro.md
+SPC-06/refactor-later.md
+SPC-06/dispatch/characterisation
+SPC-06/dispatch/acceptance
+SPC-06/transcripts/SPC-06-r1.jsonl

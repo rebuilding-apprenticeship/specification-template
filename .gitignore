@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+node_modules
+.pytest_cache/
+.ci-*.xml
+# resillm: the generated config, its log and pid, and the live transcript folder.
+# Exported copies of your runs live in SPC-NN/transcripts/ and are committed.
+.resillm/*
+!.resillm/config.example.yaml
+/transcripts/

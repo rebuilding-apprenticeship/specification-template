@@ -1,0 +1,8 @@
+SPC-02/intent-note.md
+SPC-02/spec-v1.md
+SPC-02/spec-v2.md
+SPC-02/diff-annotations.md
+SPC-02/retro-run1.md
+SPC-02/tally/acceptance
+SPC-02/transcripts/SPC-02-r1.jsonl
+SPC-02/transcripts/SPC-02-r2.jsonl

@@ -1,0 +1,6 @@
+SPC-05/plan.md
+SPC-05/parts/part-1.md
+SPC-05/merge-log.md
+SPC-05/retro.md
+SPC-05/tally/acceptance
+SPC-05/transcripts/SPC-05-r1.jsonl

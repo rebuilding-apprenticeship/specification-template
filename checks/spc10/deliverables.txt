@@ -1,0 +1,6 @@
+SPC-10/spec.md
+SPC-10/spec-v2.md
+SPC-10/differences.md
+SPC-10/reflection.md
+SPC-10/acceptance
+SPC-10/transcripts/SPC-10-r7.jsonl
