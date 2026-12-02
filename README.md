@@ -36,15 +36,15 @@ On macOS, if `python` isn't found, use `python3`.
 
 ## Agent access: resillm
 
-There is no platform agent in the pilot. You use your own key, through **resillm**, the in-house
-proxy. resillm holds the key, caps what you can spend, and records every request and response of a
+You use your own key, through **resillm**, an open-source proxy
+([github.com/maneeshchaturvedi/resillm](https://github.com/maneeshchaturvedi/resillm), MIT). resillm holds the key, caps what you can spend, and records every request and response of a
 session to `transcripts/<session>.jsonl`. Those transcripts go into your submission, and your
 reviewer reads them.
 
 Install it once (needs Go 1.22+):
 
 ```
-git clone <the resillm repository your mentor gave you> ~/src/resillm
+git clone https://github.com/maneeshchaturvedi/resillm ~/src/resillm
 cd ~/src/resillm && go install ./cmd/resillm      # into $(go env GOPATH)/bin; or set RESILLM=/path/to/resillm
 ```
 

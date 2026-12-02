@@ -36,10 +36,10 @@ DEFAULT_PORT = 8787
 DEFAULT_MODEL = "claude-sonnet-4-5"
 INSTALL_HELP = """resillm isn't installed (or isn't on your PATH).
 
-resillm is the in-house proxy that holds your API key, caps spending and records each agent
+resillm is an open-source proxy that holds your API key, caps spending and records each agent
 session for your reviewer. Install it once (needs Go 1.22+):
 
-    git clone <the resillm repository your mentor gave you> ~/src/resillm
+    git clone https://github.com/maneeshchaturvedi/resillm ~/src/resillm
     cd ~/src/resillm && go install ./cmd/resillm     # puts resillm in $(go env GOPATH)/bin
 
 Then make sure $(go env GOPATH)/bin is on your PATH, or say where the binary is with the RESILLM
