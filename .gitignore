@@ -8,3 +8,6 @@ node_modules
 .resillm/*
 !.resillm/config.example.yaml
 /transcripts/
+
+# macOS Finder files
+.DS_Store
