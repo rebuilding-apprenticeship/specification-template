@@ -14,7 +14,7 @@ Most real changes are to code nobody fully understands. A spec for a legacy chan
 more than 10 hours in the last 24 must not be assigned new jobs.**
 
 1. Read the assignment code (`dispatch/assign.py` or `src/assign.ts`, and what it calls) and the
-   production log sample (`targets/dispatch/logs/assignments-sample.log`). Write a one-page
+   production log sample (`course/targets/dispatch/logs/assignments-sample.log`). Write a one-page
    **current behaviour note** (`behaviour-note.md`): how assignment works today, and the behaviours
    you believe callers depend on, each with where you saw it.
 2. Write **characterisation tests** for those behaviours in `SPC-06/dispatch/characterisation/`, so

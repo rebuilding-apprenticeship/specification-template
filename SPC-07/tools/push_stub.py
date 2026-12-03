@@ -1,6 +1,6 @@
 """A stub of the third-party push-notification provider.
 
-    uv run --project checks python SPC-07/tools/push_stub.py --port 9100 [--latency-ms 800] [--p99-ms 4000] [--fail-rate 0.02] [--rate-limit 50]
+    uv run --project course/checks python SPC-07/tools/push_stub.py --port 9100 [--latency-ms 800] [--p99-ms 4000] [--fail-rate 0.02] [--rate-limit 50]
 
 POST /v1/push {"device": "...", "title": "...", "body": "..."} -> 202 {"id": "..."} after a delay drawn
 from the latency settings (median --latency-ms, a tail up to --p99-ms), or 503 with probability

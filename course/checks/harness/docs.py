@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 from harness import markdown as md
-from harness.layout import REPO, words
+from harness.layout import COURSE, REPO, words
 
 SPEC_SECTIONS = [
     ("1. Goal", ("goal",)),
@@ -28,7 +28,7 @@ SUMMARY_LINES = ("Gaps I could have predicted", "Gaps I could not have predicted
 
 
 def template(name: str) -> str:
-    return (REPO / "templates" / name).read_text(encoding="utf-8")
+    return (COURSE / "templates" / name).read_text(encoding="utf-8")
 
 
 def rel(path: Path) -> str:
@@ -56,7 +56,7 @@ def spec_problems(path: Path, *, constraint_checks: bool = False, needs_test_fil
     name = rel(path)
     text = read(path)
     if text is None:
-        return [f"{name} doesn't exist yet. Start it from templates/spec.md (python run.py start creates it)."]
+        return [f"{name} doesn't exist yet. Start it from course/templates/spec.md (python run.py start creates it)."]
     tmpl = template("spec.md")
     problems = []
     if re.search(r"^# Spec:\s*<", text, re.M) or not re.search(r"^# Spec:\s*\S", text, re.M):
@@ -111,7 +111,7 @@ def retro_problems(path: Path, extra_columns: tuple[str, ...] = (), min_rows: in
     name = rel(path)
     text = read(path)
     if text is None:
-        return [f"{name} doesn't exist yet. Start it from templates/retrospective.md."]
+        return [f"{name} doesn't exist yet. Start it from course/templates/retrospective.md."]
     problems = []
     secs = md.sections(text)
     gaps = md.find(secs, "gaps")

@@ -1,4 +1,4 @@
-"""The specification track's commands. Run through make; `make help` lists them.
+"""The specification track's commands. Run through run.py; `python run.py` lists them.
 
   agent EX [--run N]      start resillm if needed and print the command that launches your agent
   agent-stop              stop the resillm this repository started
@@ -396,7 +396,7 @@ def copy_starter(code: str, dest: Path, target: str, variant: str, label: str = 
     (dest / "acceptance").mkdir(exist_ok=True)
     keep = dest / "acceptance" / ".gitkeep"
     keep.write_text("")
-    print(f"Created {docs.rel(dest)} (a copy of targets/{target}/{variant})")
+    print(f"Created {docs.rel(dest)} (a copy of course/targets/{target}/{variant})")
     return True
 
 
@@ -449,7 +449,7 @@ def cmd_start(args) -> None:
         if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=REPO).returncode != 0:
             subprocess.run(["git", "commit", "-q", "-m", f"{code}: starter", "--", *committed], cwd=REPO, check=True)
             print(f"Committed the starter ({code}: starter). Your acceptance tests are compared against it.")
-    print(f"\nBrief:   briefs/{code}.md")
+    print(f"\nBrief:   course/briefs/{code}.md")
     if ex.agent:
         print(f"Agent:   python run.py agent {code}")
     print(f"Checks:  python run.py check {code}")

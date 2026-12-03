@@ -45,7 +45,7 @@ def acceptance_pass_now(code: str, w: Path | None = None) -> acc.RunResult:
     r = metrics.run_acceptance(code, w)
     if not r.collected:
         fail(f"No acceptance tests in {docs.rel(w)}/acceptance/.\nExpected: your test files there "
-             f"({'test_*.py' if layout.variant_of(code) == 'py' else '*.test.ts'}), written before the agent runs. See briefs/{code}.md.")
+             f"({'test_*.py' if layout.variant_of(code) == 'py' else '*.test.ts'}), written before the agent runs. See course/briefs/{code}.md.")
     if not r.ok:
         fail(f"Your acceptance tests fail on your current code ({r.summary}).\nExpected: they pass once the feature is done. "
              f"Run them yourself with python run.py test {code} acceptance.\n\n{_tail(r.output)}")
@@ -67,7 +67,7 @@ def acceptance_fail_on_starter(code: str, w: Path | None = None, folders: list[s
 def characterisation_pass_on_starter(code: str, w: Path) -> None:
     r = metrics.run_on_starter(code, w, ["characterisation"])
     if not r.collected:
-        fail(f"No characterisation tests in {docs.rel(w)}/characterisation/. See briefs/{code}.md, step 2.")
+        fail(f"No characterisation tests in {docs.rel(w)}/characterisation/. See course/briefs/{code}.md, step 2.")
     if not r.ok:
         fail(f"Your characterisation tests fail on the starter codebase ({r.summary}).\nExpected: they pass there, because they "
              "describe what the code does today, not what you think it should do.\n\n" + _tail(r.output))

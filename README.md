@@ -9,9 +9,9 @@ the learning is.
 Two codebases, both small enough to read in an evening, both in Python and TypeScript with the same
 behaviour:
 
-- **`tally`** (`targets/tally/`): the wallet and ledger from the verification track, in memory.
-  Most exercises add a feature to it. Read `targets/tally/README.md` before SPC-01.
-- **`dispatch`** (`targets/dispatch/`): an older delivery-scheduling service that nobody has
+- **`tally`** (`course/targets/tally/`): the wallet and ledger from the verification track, in memory.
+  Most exercises add a feature to it. Read `course/targets/tally/README.md` before SPC-01.
+- **`dispatch`** (`course/targets/dispatch/`): an older delivery-scheduling service that nobody has
   touched in years. SPC-06 and SPC-07.
 
 The gate, SPC-12, is a feature in **your own service** from the ownership track.
@@ -98,6 +98,24 @@ then your spec and acceptance tests on their own, then each run's agent output o
 hand fixes, then retrospectives. Hand fixes are allowed. They show in the history, and your reviewer
 reads it.
 
+## Where your work goes
+
+| Yours to write and edit | |
+|---|---|
+| `SPC-04/spec.md`, `SPC-04/retro.md` and the rest | your specs, notes and retrospectives, in each exercise's folder. `python run.py start` creates them from `course/templates/` |
+| `SPC-04/tally/` (or `SPC-06/dispatch/`) | the exercise's copy of the codebase. You and the agent change it; your acceptance tests go in its `acceptance/` folder |
+| `SPC-04/transcripts/`, `SPC-04/metrics.json` | your runs' transcripts and metrics. `python run.py transcripts` and `python run.py spec-metrics` write them; commit them |
+| `SPC-12/gate.toml` | where your own service is, for the gate |
+
+| Leave alone | |
+|---|---|
+| the material in `SPC-01/`, `SPC-07/` and `SPC-09/` | the tickets, simulators and seeded spec those exercises give you |
+| `course/` | the programme's part: the briefs, the checks, the tools behind `python run.py`, the codebases `start` copies (`course/targets/`) and the document templates. If something here looks wrong, ask; don't change it |
+| `transcripts/`, `.resillm/` | resillm's live recordings and its config, written by `python run.py agent`. git ignores them; `python run.py transcripts` copies your runs into the exercise's folder |
+| `run.py`, `.programme/` | the commands, and what `python run.py update` uses |
+
+`python run.py` on its own lists every command.
+
 ## Keeping up to date
 
 Now and then the programme fixes a check or clarifies a brief. `python run.py doctor` tells you when there's something new, and `python run.py update` brings it in: it changes only files you haven't touched, commits the update on `main`, and merges it into the branch you're on. Your code and write-ups are never changed; if a file you've edited also changed in the programme, it's left alone and listed. `python run.py update --dry-run` shows what it would do.
@@ -106,21 +124,21 @@ Now and then the programme fixes a check or clarifies a brief. `python run.py do
 
 | Week | Exercise | Brief |
 |---|---|---|
-| 9 | SPC-01 · Rewrite the ticket | [briefs/SPC-01.md](briefs/SPC-01.md) |
-| 9–10 | SPC-02 · First spec, first diff against intent | [briefs/SPC-02.md](briefs/SPC-02.md) |
-| 10–11 | SPC-03 · Constraints with numbers | [briefs/SPC-03.md](briefs/SPC-03.md) |
-| 11 | SPC-04 · Acceptance criteria first, as tests | [briefs/SPC-04.md](briefs/SPC-04.md) |
-| 12 | SPC-05 · Decompose for several agent runs | [briefs/SPC-05.md](briefs/SPC-05.md) |
-| 13 | SPC-06 · Specifying a change to legacy code | [briefs/SPC-06.md](briefs/SPC-06.md) |
-| 13–14 | SPC-07 · Design note with trade-offs | [briefs/SPC-07.md](briefs/SPC-07.md) |
-| 14–15 | SPC-08 · Specifying under ambiguity | [briefs/SPC-08.md](briefs/SPC-08.md) |
-| 15 | SPC-09 · Reviewing someone else's spec | [briefs/SPC-09.md](briefs/SPC-09.md) |
-| 16 | SPC-10 · Same spec, three runs | [briefs/SPC-10.md](briefs/SPC-10.md) |
-| 16–17 | SPC-11 · Measuring your own specs | [briefs/SPC-11.md](briefs/SPC-11.md) |
-| 17–18 | SPC-12 ★ · Gate: design note and spec for your service | [briefs/SPC-12.md](briefs/SPC-12.md) |
+| 9 | SPC-01 · Rewrite the ticket | [course/briefs/SPC-01.md](course/briefs/SPC-01.md) |
+| 9–10 | SPC-02 · First spec, first diff against intent | [course/briefs/SPC-02.md](course/briefs/SPC-02.md) |
+| 10–11 | SPC-03 · Constraints with numbers | [course/briefs/SPC-03.md](course/briefs/SPC-03.md) |
+| 11 | SPC-04 · Acceptance criteria first, as tests | [course/briefs/SPC-04.md](course/briefs/SPC-04.md) |
+| 12 | SPC-05 · Decompose for several agent runs | [course/briefs/SPC-05.md](course/briefs/SPC-05.md) |
+| 13 | SPC-06 · Specifying a change to legacy code | [course/briefs/SPC-06.md](course/briefs/SPC-06.md) |
+| 13–14 | SPC-07 · Design note with trade-offs | [course/briefs/SPC-07.md](course/briefs/SPC-07.md) |
+| 14–15 | SPC-08 · Specifying under ambiguity | [course/briefs/SPC-08.md](course/briefs/SPC-08.md) |
+| 15 | SPC-09 · Reviewing someone else's spec | [course/briefs/SPC-09.md](course/briefs/SPC-09.md) |
+| 16 | SPC-10 · Same spec, three runs | [course/briefs/SPC-10.md](course/briefs/SPC-10.md) |
+| 16–17 | SPC-11 · Measuring your own specs | [course/briefs/SPC-11.md](course/briefs/SPC-11.md) |
+| 17–18 | SPC-12 ★ · Gate: design note and spec for your service | [course/briefs/SPC-12.md](course/briefs/SPC-12.md) |
 
-Every spec uses `templates/spec.md`: eight sections, none left out ("None, because …" is fine).
-Every run that produces code gets a retrospective from `templates/retrospective.md`, with a gap code
+Every spec uses `course/templates/spec.md`: eight sections, none left out ("None, because …" is fine).
+Every run that produces code gets a retrospective from `course/templates/retrospective.md`, with a gap code
 per gap. Before you call a spec ready, go through the checklist:
 
 - Could someone build a client against §5 before any code exists?
@@ -154,5 +172,5 @@ SPC-11 asks you to read these numbers critically.
   unsaid.
 - **The checks are the floor, not the grade.** They check structure and run your tests. They can't
   tell whether a spec is good. Each brief says what they can't judge; your reviewer covers it.
-- **Don't edit `checks/`, `targets/` or `templates/`.** If you think a check is wrong, say so in
+- **Don't edit `course/`.** If you think a check is wrong, say so in
   your pull request, or use **Flag** on the exercise page of the website.

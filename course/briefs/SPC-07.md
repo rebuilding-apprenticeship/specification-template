@@ -27,7 +27,7 @@ Then write the spec for the recommended option (`spec.md`).
 ## Material
 
 - `SPC-07/tools/lb_sim.py`: a TCP proxy that behaves like the production load balancer (60 s idle
-  timeout, a connection cap). `uv run --project checks python SPC-07/tools/lb_sim.py --help`.
+  timeout, a connection cap). `uv run --project course/checks python SPC-07/tools/lb_sim.py --help`.
 - `SPC-07/tools/push_stub.py`: the push provider, with configurable latency, failures and rate limit.
 - `SPC-07/dispatch/`: a copy of dispatch for prototypes that need it.
 

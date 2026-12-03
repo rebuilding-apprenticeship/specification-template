@@ -1,6 +1,6 @@
 """A simulated load balancer: a TCP proxy that behaves like the one in front of dispatch.
 
-    uv run --project checks python SPC-07/tools/lb_sim.py --listen 9000 --upstream 127.0.0.1:8000 [--idle-timeout 60] [--max-conn 200]
+    uv run --project course/checks python SPC-07/tools/lb_sim.py --listen 9000 --upstream 127.0.0.1:8000 [--idle-timeout 60] [--max-conn 200]
 
 - closes a connection when no bytes have moved in either direction for --idle-timeout seconds
   (production: 60 s), which is what happens to a quiet SSE stream or WebSocket;
