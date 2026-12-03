@@ -1,13 +1,13 @@
 {
  "template": "rebuilding-apprenticeship/specification-template",
- "version": "26fd5f660189",
+ "version": "7ec75ec0dc14",
  "files": {
   ".devcontainer/devcontainer.json": "3d8bd38d82851beea8b91e45b1e17a66d529c7e859db5d9a42e6a7d3888316f0",
   ".devcontainer/setup.sh": "6c6790dc50020682ccdac40ecff3e054e4acc57c616dc05a25017d41f56c68fd",
   ".githooks/pre-commit": "f6345f15127b7472370d9e8a07abbb4b8e547dbeefbff7a4867f853a27badba7",
   ".github/workflows/checks.yml": "769deae99fe2327a00070fbe4d4402138b6fa87b34c1c99300eb364a59c662b4",
   ".gitignore": "2519e15eed97b6d5ac358136186ee01e6f6088b1a049f15b5b8196be2303313e",
-  ".programme/update.py": "01f36510847d7ab05f611de329f8baafdae7b988635263885d22eae225583b36",
+  ".programme/update.py": "8cf1513d16ddcb7ac9320bb61d6702764e53f81c7efc2220d964105e84463244",
   ".resillm/config.example.yaml": "778e23bde89bdd3db85456684390097bc0601390acadf8d5260f98885032ef9b",
   "LICENSE": "99076fe6bbd3115a2a4c84adfba0dc071e4f7d681e6d1d6b33c0875fca944364",
   "LICENSE-CONTENT.md": "a19519a00bdd9e756c0cf42249b1cb52f4949b8d06988b7841492657ca934606",
