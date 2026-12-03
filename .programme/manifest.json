@@ -1,6 +1,6 @@
 {
  "template": "rebuilding-apprenticeship/specification-template",
- "version": "959446cfe603",
+ "version": "26fd5f660189",
  "files": {
   ".devcontainer/devcontainer.json": "3d8bd38d82851beea8b91e45b1e17a66d529c7e859db5d9a42e6a7d3888316f0",
   ".devcontainer/setup.sh": "6c6790dc50020682ccdac40ecff3e054e4acc57c616dc05a25017d41f56c68fd",
@@ -9,8 +9,8 @@
   ".gitignore": "2519e15eed97b6d5ac358136186ee01e6f6088b1a049f15b5b8196be2303313e",
   ".programme/update.py": "01f36510847d7ab05f611de329f8baafdae7b988635263885d22eae225583b36",
   ".resillm/config.example.yaml": "778e23bde89bdd3db85456684390097bc0601390acadf8d5260f98885032ef9b",
-  "LICENSE": "a6cd2334f9f18d8951ab0a238c2a18b2b19289125dcab07949fc8a5f7bb5f5f5",
-  "LICENSE-CONTENT.md": "84c6e794187569e9afb556ef7e8f9cf7e97ae6acb16c0b2cc8cd0fb8893f8091",
+  "LICENSE": "99076fe6bbd3115a2a4c84adfba0dc071e4f7d681e6d1d6b33c0875fca944364",
+  "LICENSE-CONTENT.md": "a19519a00bdd9e756c0cf42249b1cb52f4949b8d06988b7841492657ca934606",
   "README.md": "50758dcb65d9be154689182c64c3cff8381de424d57780b7dab346cce70de35c",
   "SPC-01/ticket1.md": "a0ed2d3bf186bb432eaf20fecbe1a7c4f0bcc3a28b02f668c394cea7cba6eccb",
   "SPC-01/tickets.md": "607d058afeb9d329cc660728be051a9b7bd97ae430fa8bf9aea21b3e16e62561",
